@@ -6,7 +6,7 @@
   --ink: #161b18;
   --text: #424944;
   --muted: #747c76;
-  --surface: #ffffff;
+  --surface: #f4f6f4;
   --surface-soft: #f4f6f4;
   --surface-mid: #e9eeea;
   --charcoal: #1a201c;
@@ -67,7 +67,7 @@ p { margin: 0; }
   justify-content: space-between;
   padding: 0 max(24px, calc((100vw - var(--max-width)) / 2));
   border-bottom: 1px solid rgba(220, 226, 221, 0.88);
-  background: rgba(255, 255, 255, 0.92);
+  background: var(--green-soft);
   backdrop-filter: blur(18px);
 }
 
@@ -122,7 +122,7 @@ p { margin: 0; }
   padding: 116px 0 0;
   background:
     radial-gradient(circle at 85% 15%, rgba(17, 136, 71, 0.13), transparent 26%),
-    linear-gradient(180deg, #ffffff 0%, #f7f9f7 100%);
+    linear-gradient(180deg, var(--surface) 0%, var(--surface-mid) 100%);
 }
 .hero::before {
   content: "";
@@ -310,7 +310,7 @@ p { margin: 0; }
   line-height: 1.72;
 }
 
-.capabilities-section { background: #fff; }
+.capabilities-section { background: var(--surface); }
 .capability-list { border-top: 1px solid var(--border); }
 .capability-row {
   display: grid;
@@ -368,7 +368,7 @@ p { margin: 0; }
 .project-footer { display: flex; flex-wrap: wrap; gap: 8px; }
 .project-footer span { padding: 6px 9px; border-radius: 7px; background: rgba(255,255,255,.055); color: #adb8b0; font-size: .7rem; }
 
-.stack-section { background: #f7f9f7; }
+.stack-section { background: var(--surface-mid); }
 .stack-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -388,7 +388,7 @@ p { margin: 0; }
 .stack-group h3 { margin-bottom: 14px; }
 .stack-group p { color: var(--muted); font-size: .94rem; }
 
-.principles-section { background: #fff; }
+.principles-section { background: var(--surface); }
 .principles-intro {
   display: grid;
   grid-template-columns: 1.1fr .9fr;
@@ -409,7 +409,7 @@ p { margin: 0; }
 .principles-grid h3 { margin-bottom: 12px; }
 .principles-grid p { color: var(--muted); }
 
-.contact-section { padding-top: 36px; background: #fff; }
+.contact-section { padding-top: 36px; background: var(--surface); }
 .contact-panel {
   display: grid;
   grid-template-columns: .8fr 1.2fr;
@@ -492,7 +492,7 @@ textarea.form-control { min-height: 136px; resize: vertical; }
     align-items: flex-start;
     gap: 18px;
     padding: 26px 24px;
-    background: #fff;
+    background: var(--green-soft);
     border-bottom: 1px solid var(--border);
     box-shadow: 0 20px 40px rgba(17, 24, 19, .08);
   }
